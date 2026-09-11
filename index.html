@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>REACH — Social Media Marketing &amp; AI-Assisted Business Growth</title>
+  <meta name="description" content="REACH amplifies your brand with data-driven social media marketing, AI-assisted growth strategies, and deep analytics. Reach your full potential." />
+  <meta property="og:title" content="REACH — Amplified by Intelligence" />
+  <meta property="og:description" content="Data-driven social media marketing and AI-assisted business growth." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#000000" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ PARTICLE BACKGROUND (site-wide) ============ -->
+  <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <a href="#hero" class="nav-logo" id="nav-logo">
+      <img src="assets/images/reach-logo-small.png" alt="REACH" class="nav-logo-img" />
+    </a>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#hero" class="active" data-nav>Home</a></li>
+      <li><a href="#services" data-nav>Services</a></li>
+      <li><a href="#clients" data-nav>Clients</a></li>
+      <li><a href="#contact" data-nav>Contact</a></li>
+    </ul>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav-overlay" id="mobile-nav">
+    <a href="#hero" data-mobile-nav>Home</a>
+    <a href="#services" data-mobile-nav>Services</a>
+    <a href="#clients" data-mobile-nav>Clients</a>
+    <a href="#contact" data-mobile-nav>Contact</a>
+  </div>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero section" id="hero">
+
+      <div class="hero-content">
+        <h1>
+          <span class="highlight">Reach Your Full</span>
+          <span class="highlight">Potential.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Amplified by intelligence — we harness AI-driven insights and strategic social media marketing to accelerate your brand's growth.
+        </p>
+        <a href="#services" class="btn" id="hero-cta">
+          Explore Growth
+          <span class="btn-arrow">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section" id="services">
+      <div class="container">
+        <span class="section-label reveal">What We Do</span>
+        <h2 class="section-title reveal">Services Built for <br/>the Future</h2>
+        <p class="section-desc reveal">We blend cutting-edge AI with creative strategy to deliver measurable, sustainable growth for your brand.</p>
+
+        <div class="services-grid">
+          <!-- Card 1: Social Media Marketing -->
+          <div class="service-card reveal reveal-delay-1" id="service-smm">
+            <div class="service-icon">
+              <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="12" r="4" />
+                <circle cx="10" cy="34" r="4" />
+                <circle cx="38" cy="34" r="4" />
+                <circle cx="24" cy="38" r="3" />
+                <circle cx="14" cy="20" r="3" />
+                <circle cx="34" cy="20" r="3" />
+                <line x1="24" y1="16" x2="14" y2="20" />
+                <line x1="24" y1="16" x2="34" y2="20" />
+                <line x1="14" y1="23" x2="10" y2="30" />
+                <line x1="34" y1="23" x2="38" y2="30" />
+                <line x1="13" y1="36" x2="21" y2="38" />
+                <line x1="35" y1="36" x2="27" y2="38" />
+              </svg>
+            </div>
+            <h3>Social Media Marketing</h3>
+            <p>Strategic content creation and community management across every platform. We build authentic connections that turn followers into loyal customers.</p>
+          </div>
+
+          <!-- Card 2: AI-Assisted Growth -->
+          <div class="service-card reveal reveal-delay-2" id="service-ai">
+            <div class="service-icon">
+              <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                <rect x="16" y="8" width="16" height="12" rx="2" />
+                <line x1="24" y1="20" x2="24" y2="28" />
+                <line x1="24" y1="28" x2="12" y2="34" />
+                <line x1="24" y1="28" x2="36" y2="34" />
+                <rect x="6" y="34" width="12" height="8" rx="1.5" />
+                <rect x="30" y="34" width="12" height="8" rx="1.5" />
+                <circle cx="24" cy="28" r="2.5" />
+                <line x1="20" y1="14" x2="28" y2="14" />
+                <line x1="22" y1="11" x2="22" y2="17" />
+                <line x1="26" y1="11" x2="26" y2="17" />
+              </svg>
+            </div>
+            <h3>AI-Assisted Growth</h3>
+            <p>Machine learning models that predict trends, optimize campaigns in real-time, and uncover hidden opportunities your competitors haven't seen yet.</p>
+          </div>
+
+          <!-- Card 3: Analytics -->
+          <div class="service-card reveal reveal-delay-3" id="service-analytics">
+            <div class="service-icon">
+              <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                <polyline points="6,38 14,26 22,30 30,16 38,22 46,10" />
+                <line x1="6" y1="42" x2="46" y2="42" />
+                <line x1="6" y1="42" x2="6" y2="6" />
+                <circle cx="14" cy="26" r="2.5" />
+                <circle cx="22" cy="30" r="2.5" />
+                <circle cx="30" cy="16" r="2.5" />
+                <circle cx="38" cy="22" r="2.5" />
+                <circle cx="46" cy="10" r="2.5" />
+              </svg>
+            </div>
+            <h3>Deep Analytics</h3>
+            <p>Comprehensive dashboards and actionable reports that translate complex data into clear business decisions. Know exactly what's working and why.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CLIENTS ============ -->
+    <section class="section clients-section" id="clients">
+      <div class="container">
+        <span class="section-label reveal">Trusted By</span>
+        <h2 class="section-title reveal">Our Clients</h2>
+        <p class="section-desc reveal">We partner with forward-thinking businesses ready to scale with intelligence.</p>
+
+        <div class="clients-grid">
+          <!-- Mitra Clinic -->
+          <div class="client-card reveal reveal-delay-1" id="client-mitra">
+            <img
+              src="assets/images/mitra-clinic-logo.svg"
+              alt="Mitra Clinic logo"
+              class="client-logo"
+              loading="lazy"
+            />
+            <div class="client-details">
+              <p class="client-partnership">Strategic Partnership since February 2026</p>
+              <div class="client-links">
+                <a href="https://instagram.com/skin_mitra" target="_blank" rel="noopener noreferrer" class="client-link"><svg class="client-link-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>@skin_mitra</a>
+                <a href="https://themitraclinic.com" target="_blank" rel="noopener noreferrer" class="client-link"><svg class="client-link-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z"/></svg>themitraclinic.com</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kapil Uniforms -->
+          <div class="client-card reveal reveal-delay-2" id="client-kapil">
+            <img
+              src="assets/images/kapil-uniforms-logo.svg"
+              alt="Kapil Uniforms logo"
+              class="client-logo"
+              loading="lazy"
+            />
+            <div class="client-details">
+              <p class="client-partnership">Strategic Partnership since May 2026</p>
+              <div class="client-links">
+                <a href="https://instagram.com/kapiluniforms" target="_blank" rel="noopener noreferrer" class="client-link"><svg class="client-link-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>@kapiluniforms</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <span class="section-label reveal">Get In Touch</span>
+        <h2 class="section-title reveal">Let's Build Your <br/>Growth Strategy</h2>
+
+        <div class="contact-wrapper">
+          <div class="contact-info reveal">
+            <h3>Ready to amplify your reach?</h3>
+            <p>Tell us about your business and goals. We'll craft a tailored strategy that turns data into growth.</p>
+
+            <div class="contact-detail">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              <span>reach4growth.hq@gmail.com</span>
+            </div>
+
+            <div class="contact-detail">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>Vijayapura, Karnataka, INDIA</span>
+            </div>
+          </div>
+
+          <form class="contact-form reveal reveal-delay-1" id="contact-form" novalidate>
+            <div class="form-group">
+              <input type="text" id="form-name" name="name" placeholder=" " required autocomplete="name" />
+              <label for="form-name">Your Name</label>
+              <span class="form-line"></span>
+              <span class="form-error" id="error-name">Please enter your name</span>
+            </div>
+
+            <div class="form-group">
+              <input type="email" id="form-email" name="email" placeholder=" " required autocomplete="email" />
+              <label for="form-email">Email Address</label>
+              <span class="form-line"></span>
+              <span class="form-error" id="error-email">Please enter a valid email</span>
+            </div>
+
+            <div class="form-group">
+              <input type="text" id="form-company" name="company" placeholder=" " autocomplete="organization" />
+              <label for="form-company">Company</label>
+              <span class="form-line"></span>
+            </div>
+
+            <div class="form-group">
+              <textarea id="form-message" name="message" placeholder=" " required rows="4"></textarea>
+              <label for="form-message">Your Message</label>
+              <span class="form-line"></span>
+              <span class="form-error" id="error-message">Please enter a message</span>
+            </div>
+
+            <button type="submit" class="btn btn-submit" id="btn-submit">
+              Submit Strategy
+              <span class="btn-arrow">→</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="footer">
+    <span class="footer-copy">&copy; 2026 REACH. All rights reserved.</span>
+    <div class="footer-socials">
+      <a href="#" aria-label="Instagram" id="social-instagram">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="17.5" cy="6.5" r="1.2"/>
+        </svg>
+      </a>
+      <a href="#" aria-label="LinkedIn" id="social-linkedin">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <rect x="2" y="9" width="4" height="12" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="4" cy="4" r="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+      </a>
+      <a href="#" aria-label="X (Twitter)" id="social-twitter">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 4l6.5 8L4 20h2l5.5-6.8L16 20h5l-7-8.5L20 4h-2l-5 6.2L9 4H4z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/hero-canvas.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

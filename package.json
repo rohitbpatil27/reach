@@ -1,0 +1,14 @@
+{
+  "name": "reach",
+  "version": "1.0.0",
+  "private": true,
+  "description": "REACH — Social Media Marketing & AI-Assisted Business Growth",
+  "scripts": {
+    "dev": "serve .",
+    "start": "serve .",
+    "deploy": "vercel --prod"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}

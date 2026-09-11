@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80">
+  <!-- Kapil Uniforms Logo — Shield/badge icon + wordmark -->
+  <!-- Shield icon -->
+  <path d="M22 14 L10 22 L10 42 Q10 56 22 62 Q34 56 34 42 L34 22 Z"
+        fill="none" stroke="#999" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="22" y="46" text-anchor="middle" font-family="'Outfit', sans-serif" font-weight="800" font-size="18" fill="#ccc">K</text>
+
+  <!-- Wordmark -->
+  <text x="48" y="48" font-family="'Outfit', 'Inter', sans-serif" font-weight="700" font-size="28" fill="#ffffff" letter-spacing="2">KAPIL</text>
+  <text x="160" y="48" font-family="'Inter', sans-serif" font-weight="300" font-size="28" fill="#999999" letter-spacing="2">UNIFORMS</text>
+</svg>
