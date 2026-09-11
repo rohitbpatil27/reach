@@ -131,7 +131,7 @@
       }
     });
 
-    contactForm.addEventListener('submit', function (e) {
+    contactForm.addEventListener('submit', async function (e) {
       e.preventDefault();
       let valid = true;
 
@@ -155,24 +155,89 @@
 
       if (!valid) return;
 
-      // Simulate submission
+      const companyInput = document.getElementById('form-company');
+      const formStatus = document.getElementById('form-status');
+
+      // Set loading state
+      submitBtn.disabled = true;
       submitBtn.classList.add('sending');
-      submitBtn.innerHTML = 'Sending... <span class="btn-arrow">⟳</span>';
+      submitBtn.innerHTML = 'Sending Strategy... <span class="btn-spinner">⟳</span>';
+      if (formStatus) {
+        formStatus.style.display = 'none';
+        formStatus.className = 'form-status';
+        formStatus.textContent = '';
+      }
 
-      setTimeout(() => {
+      try {
+        const payload = {
+          name: nameInput.value.trim(),
+          email: emailInput.value.trim(),
+          company: companyInput ? companyInput.value.trim() || 'Not specified' : 'Not specified',
+          message: messageInput.value.trim(),
+          _subject: `New Growth Strategy Inquiry from ${nameInput.value.trim()}`,
+          _template: 'table',
+          _captcha: 'false'
+        };
+
+        const response = await fetch('https://formsubmit.co/ajax/reach4growth.hq@gmail.com', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify(payload)
+        });
+
+        const data = await response.json().catch(() => ({}));
+
+        if (response.ok && (data.success === 'true' || data.success === true)) {
+          submitBtn.classList.remove('sending');
+          submitBtn.classList.add('sent');
+          submitBtn.innerHTML = 'Strategy Sent ✓';
+
+          if (formStatus) {
+            formStatus.className = 'form-status success';
+            formStatus.textContent = 'Thank you! Your request has been sent to reach4growth.hq@gmail.com. We will be in touch shortly.';
+            formStatus.style.display = 'block';
+          }
+
+          // Reset form fields
+          contactForm.reset();
+
+          setTimeout(() => {
+            submitBtn.classList.remove('sent');
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = 'Submit Strategy <span class="btn-arrow">→</span>';
+          }, 4000);
+        } else {
+          // Check if FormSubmit returned an activation notice or error
+          const msg = data.message || '';
+          if (msg.toLowerCase().includes('activation')) {
+            submitBtn.classList.remove('sending');
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = 'Activation Required';
+
+            if (formStatus) {
+              formStatus.className = 'form-status error';
+              formStatus.textContent = 'A one-time activation email was sent to reach4growth.hq@gmail.com. Please click "Activate Form" in that email to receive inquiries.';
+              formStatus.style.display = 'block';
+            }
+          } else {
+            throw new Error(msg || 'Failed to send message.');
+          }
+        }
+      } catch (err) {
+        console.error('Submission error:', err);
         submitBtn.classList.remove('sending');
-        submitBtn.classList.add('sent');
-        submitBtn.innerHTML = 'Strategy Sent ✓';
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = 'Submit Strategy <span class="btn-arrow">→</span>';
 
-        // Reset form
-        contactForm.reset();
-
-        // Reset button after 3 seconds
-        setTimeout(() => {
-          submitBtn.classList.remove('sent');
-          submitBtn.innerHTML = 'Submit Strategy <span class="btn-arrow">→</span>';
-        }, 3000);
-      }, 1500);
+        if (formStatus) {
+          formStatus.className = 'form-status error';
+          formStatus.textContent = 'Could not send inquiry online. Please email us directly at reach4growth.hq@gmail.com.';
+          formStatus.style.display = 'block';
+        }
+      }
     });
   }
 

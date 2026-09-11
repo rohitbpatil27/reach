@@ -122,38 +122,19 @@ p {
   left: 0;
   right: 0;
   z-index: 1000;
-  padding: 0.5rem clamp(1.5rem, 5vw, 4rem);
+  padding: 1.25rem clamp(1.5rem, 5vw, 4rem);
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  transition: background var(--transition-base), backdrop-filter var(--transition-base), box-shadow var(--transition-base);
+  justify-content: flex-end;
+  transition: background var(--transition-base), backdrop-filter var(--transition-base), box-shadow var(--transition-base), padding var(--transition-base);
 }
 
 .navbar.scrolled {
+  padding: 0.85rem clamp(1.5rem, 5vw, 4rem);
   background: var(--bg-glass);
   backdrop-filter: blur(20px) saturate(1.5);
   -webkit-backdrop-filter: blur(20px) saturate(1.5);
   box-shadow: 0 1px 0 var(--border-secondary);
-}
-
-.nav-logo {
-  display: flex;
-  align-items: center;
-  transition: opacity var(--transition-fast);
-}
-
-.nav-logo:hover .nav-logo-img {
-  opacity: 0.75;
-}
-
-.nav-logo-img {
-  width: 160px;
-  height: 32px;
-  object-fit: cover;
-  display: block;
-  filter: invert(1);
-  mix-blend-mode: screen;
-  transition: opacity var(--transition-fast);
 }
 
 .nav-links {
@@ -658,6 +639,27 @@ main {
   transform: translateY(0);
 }
 
+.form-status {
+  padding: 0.85rem 1.25rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+  line-height: 1.5;
+  transition: all var(--transition-base);
+}
+
+.form-status.success {
+  background: rgba(74, 222, 128, 0.1);
+  border: 1px solid rgba(74, 222, 128, 0.35);
+  color: #4ade80;
+}
+
+.form-status.error {
+  background: rgba(248, 113, 113, 0.1);
+  border: 1px solid rgba(248, 113, 113, 0.35);
+  color: #f87171;
+}
+
 .btn-submit {
   align-self: flex-start;
   margin-top: 0.5rem;
@@ -665,7 +667,17 @@ main {
 
 .btn-submit.sending {
   pointer-events: none;
-  opacity: 0.6;
+  opacity: 0.7;
+}
+
+.btn-spinner {
+  display: inline-block;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
 }
 
 .btn-submit.sent {

@@ -29,10 +29,6 @@
 
   <!-- ============ NAVIGATION ============ -->
   <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
-    <a href="#hero" class="nav-logo" id="nav-logo">
-      <img src="assets/images/reach-logo-small.png" alt="REACH" class="nav-logo-img" />
-    </a>
-
     <ul class="nav-links" id="nav-links">
       <li><a href="#hero" class="active" data-nav>Home</a></li>
       <li><a href="#services" data-nav>Services</a></li>
@@ -217,7 +213,11 @@
             </div>
           </div>
 
-          <form class="contact-form reveal reveal-delay-1" id="contact-form" novalidate>
+          <form class="contact-form reveal reveal-delay-1" id="contact-form" action="https://formsubmit.co/reach4growth.hq@gmail.com" method="POST" novalidate>
+            <input type="hidden" name="_subject" value="New Growth Strategy Inquiry — REACH" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+
             <div class="form-group">
               <input type="text" id="form-name" name="name" placeholder=" " required autocomplete="name" />
               <label for="form-name">Your Name</label>
@@ -244,6 +244,8 @@
               <span class="form-line"></span>
               <span class="form-error" id="error-message">Please enter a message</span>
             </div>
+
+            <div class="form-status" id="form-status" role="alert" style="display: none;"></div>
 
             <button type="submit" class="btn btn-submit" id="btn-submit">
               Submit Strategy
