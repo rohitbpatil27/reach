@@ -172,7 +172,9 @@
         `*Message:* ${message}`
       ].join('\n');
 
-      const whatsappUrl = `https://wa.me/919036248059?text=${encodeURIComponent(whatsappText)}`;
+      const encodedText = encodeURIComponent(whatsappText);
+      const whatsappUrl = `https://wa.me/919036248059?text=${encodedText}`;
+      const secondaryWhatsappUrl = `https://wa.me/919738439920?text=${encodedText}`;
 
       // Open WhatsApp synchronously in submit handler so browsers don't block the popup
       window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
@@ -183,14 +185,27 @@
       if (formStatus) {
         formStatus.className = 'form-status success';
         formStatus.textContent = 'Redirecting to WhatsApp... ';
-        const fallbackLink = document.createElement('a');
-        fallbackLink.href = whatsappUrl;
-        fallbackLink.target = '_blank';
-        fallbackLink.rel = 'noopener noreferrer';
-        fallbackLink.textContent = 'Click here if it did not open.';
-        fallbackLink.style.textDecoration = 'underline';
-        fallbackLink.style.color = 'inherit';
-        formStatus.appendChild(fallbackLink);
+
+        const primaryLink = document.createElement('a');
+        primaryLink.href = whatsappUrl;
+        primaryLink.target = '_blank';
+        primaryLink.rel = 'noopener noreferrer';
+        primaryLink.textContent = 'Open (+91 90362 48059)';
+        primaryLink.style.textDecoration = 'underline';
+        primaryLink.style.color = 'inherit';
+        formStatus.appendChild(primaryLink);
+
+        formStatus.appendChild(document.createTextNode(' · '));
+
+        const secondaryLink = document.createElement('a');
+        secondaryLink.href = secondaryWhatsappUrl;
+        secondaryLink.target = '_blank';
+        secondaryLink.rel = 'noopener noreferrer';
+        secondaryLink.textContent = 'Message (+91 97384 39920)';
+        secondaryLink.style.textDecoration = 'underline';
+        secondaryLink.style.color = 'inherit';
+        formStatus.appendChild(secondaryLink);
+
         formStatus.style.display = 'block';
       }
 
