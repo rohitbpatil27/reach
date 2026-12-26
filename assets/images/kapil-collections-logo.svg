@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80">
+  <!-- Kapil Collections Logo — Heritage crest + wordmark -->
+  <rect x="10" y="20" width="32" height="40" rx="2" fill="none" stroke="#999" stroke-width="1.5"/>
+  <path d="M18 32 L26 40 L18 48 M26 32 L34 40 L26 48" fill="none" stroke="#ccc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Wordmark -->
+  <text x="54" y="48" font-family="'Outfit', 'Inter', sans-serif" font-weight="700" font-size="24" fill="#ffffff" letter-spacing="2">KAPIL</text>
+  <text x="142" y="48" font-family="'Inter', sans-serif" font-weight="300" font-size="24" fill="#999999" letter-spacing="2">COLLECTIONS</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80">
+  <!-- Dr. Shashank Kari Logo — Pulse/vascular monogram + wordmark -->
+  <circle cx="26" cy="40" r="16" fill="none" stroke="#999" stroke-width="1.5"/>
+  <polyline points="14,40 20,40 23,31 28,49 32,40 38,40" fill="none" stroke="#ccc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Wordmark -->
+  <text x="54" y="47" font-family="'Outfit', 'Inter', sans-serif" font-weight="700" font-size="22" fill="#ffffff" letter-spacing="1.5">DR. SHASHANK</text>
+  <text x="252" y="47" font-family="'Inter', sans-serif" font-weight="300" font-size="22" fill="#999999" letter-spacing="1.5">KARI</text>
+</svg>
